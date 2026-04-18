@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSDA Award — Competition of Student Disaster Awareness</title>
+    <meta name="description"
+        content="CSDA Award — Competition of Student Disaster Awareness. Platform kolaborasi untuk mewujudkan sekolah tangguh, siaga, dan sadar bencana di wilayah Kabupaten Malang, Kota Malang, dan Kota Batu.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="logo_lp2m_bnpb.png" alt="Logo LP2M UM & BNPB" class="nav-logo-img" />
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#fitur" class="nav-link">Fitur</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#alur" class="nav-link">Alur Kompetisi</a>
+                <a href="#kuis" class="nav-link">Kuis</a>
+            </div>
+            <a href="quiz.html" class="nav-cta">Mulai Kuis</a>
+            <button class="nav-hamburger" id="navHamburger" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+    <section id="beranda" class="hero">
+        <div class="hero-bg">
+            <img src="volcano_hero_bg.png" alt="Volcanic eruption background" class="hero-bg-img" />
+            <div class="hero-overlay"></div>
+            <div class="hero-overlay-gradient"></div>
+        </div>
+
+        <!-- Floating particles -->
+        <div class="hero-particles" id="heroParticles"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L3 7V13C3 19.1 6.8 24.5 12 26C17.2 24.5 21 19.1 21 13V7L12 2Z" fill="#FFB800" />
+                    <path d="M9 13L11 15L15 11" stroke="#0c0c14" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                <span>Sekolah Siaga Bencana 2026</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-gold">COMPETITION OF</span>
+                <span class="hero-title-gold">STUDENT DISASTER</span>
+                <span class="hero-title-white">AWARENESS</span>
+            </h1>
+            <p class="hero-desc">
+                Mewujudkan sekolah yang tangguh, siaga, dan sadar bencana melalui kolaborasi
+                akademisi, pemerintah, masyarakat, dan sekolah sebagai garda terdepan.
+            </p>
+            <div class="hero-buttons">
+                <a href="#tentang" class="btn btn-primary" id="heroCtaPrimary">
+                    <span>Pelajari Selengkapnya</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="quiz.html" class="btn btn-outline" id="heroCtaSecondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <span>Mulai Kuis</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Peserta</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Sekolah</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label">Kategori Bencana</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll ke bawah</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FEATURES / MENU SECTION ═══════════════════ -->
+    <section id="fitur" class="section section-features">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Fitur Program</span>
+                <h2 class="section-title">Materi & Instrumen <span class="text-gradient">Kompetisi</span></h2>
+                <p class="section-desc">Akses seluruh dokumen dan instrumen yang dibutuhkan untuk mempersiapkan diri
+                    dalam kompetisi CSDA.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Card 1: Guide Book -->
+                <div class="feature-card reveal-up" style="--delay: 0.1s">
+                    <div class="feature-card-glow"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon" style="--icon-color: #4285F4;">
+                            <svg width="36" height="36" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="18" y="16" width="28" height="38" rx="2" fill="#4285F4" stroke="currentColor"
+                                    stroke-width="2.5" />
+                                <path d="M18 46H46V50C46 51.1046 45.1046 52 44 52H18V46Z" fill="#F4B400"
+                                    stroke="currentColor" stroke-width="2.5" />
+                                <line x1="24" y1="24" x2="40" y2="24" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <line x1="24" y1="32" x2="40" y2="32" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <line x1="24" y1="40" x2="34" y2="40" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <circle cx="32" cy="14" r="10" fill="#EA4335" stroke="currentColor"
+                                    stroke-width="2.5" />
+                                <path d="M32 9V11" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+                                <path d="M32 14V19" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="feature-title">Guide Book CSDA</h3>
+                    <p class="feature-desc">Panduan lengkap kompetisi termasuk peraturan, kategori penilaian, dan
+                        prosedur pelaksanaan.</p>
+                    <a href="https://drive.google.com/file/d/1aF_7cWGlFdtYlPYLjw1Gbg9IiXyW2G1S/view" target="_blank"
+                        class="feature-link">
+                        <span>Unduh Panduan</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 2: Instrumen Sarana -->
+                <div class="feature-card reveal-up" style="--delay: 0.2s">
+                    <div class="feature-card-glow"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon" style="--icon-color: #34A853;">
+                            <svg width="36" height="36" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M32 20C32 20 26 16 14 16V46C26 46 32 50 32 50C32 50 38 46 50 46V16C38 16 32 20 32 20Z"
+                                    fill="white" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+                                <path d="M32 20V50" stroke="currentColor" stroke-width="2.5" />
+                                <line x1="18" y1="24" x2="28" y2="24" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <line x1="18" y1="32" x2="28" y2="32" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <line x1="36" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <line x1="36" y1="32" x2="46" y2="32" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <circle cx="20" cy="42" r="7" fill="#4285F4" stroke="currentColor" stroke-width="2.5" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="feature-title">Instrumen Sarana</h3>
+                    <p class="feature-desc">Instrumen penilaian sarana prasarana sekolah dalam mendukung kesiapsiagaan
+                        bencana.</p>
+                    <a href="https://drive.google.com/file/d/1-VX0z7kGNyfCz4ZhWqrYST1CW4g-JWW6/view" target="_blank"
+                        class="feature-link">
+                        <span>Lihat Instrumen</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 3: Soal Kebencanaan -->
+                <div class="feature-card reveal-up" style="--delay: 0.3s">
+                    <div class="feature-card-glow"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon" style="--icon-color: #F4B400;">
+                            <svg width="36" height="36" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="16" y="10" width="32" height="46" rx="2" fill="#F4B400" stroke="currentColor"
+                                    stroke-width="2.5" />
+                                <text x="32" y="22" font-family="Arial" font-size="10" font-weight="900"
+                                    text-anchor="middle" fill="currentColor">TEST</text>
+                                <line x1="16" y1="26" x2="48" y2="26" stroke="currentColor" stroke-width="2.5" />
+                                <rect x="20" y="32" width="7" height="7" fill="white" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M22 35.5L23.5 37L26 33" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <line x1="32" y1="35" x2="44" y2="35" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <rect x="20" y="44" width="7" height="7" fill="white" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <line x1="32" y1="47" x2="40" y2="47" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="feature-title">Soal Kebencanaan</h3>
+                    <p class="feature-desc">Bank soal tentang mitigasi bencana, evakuasi, P3K, dan pengetahuan
+                        kebencanaan lainnya.</p>
+                    <a href="quiz.html" class="feature-link">
+                        <span>Akses Soal</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 4: Angket Validasi -->
+                <div class="feature-card reveal-up" style="--delay: 0.4s">
+                    <div class="feature-card-glow"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon" style="--icon-color: #EA4335;">
+                            <svg width="36" height="36" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="18" y="16" width="28" height="40" rx="2" fill="#E8EAED" stroke="currentColor"
+                                    stroke-width="2.5" />
+                                <rect x="26" y="10" width="12" height="10" rx="2" fill="#9AA0A6" stroke="currentColor"
+                                    stroke-width="2.5" />
+                                <circle cx="32" cy="14" r="2" fill="white" />
+                                <rect x="22" y="26" width="6" height="6" fill="#34A853" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M23 29L25 31L27 27" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <line x1="32" y1="29" x2="42" y2="29" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <rect x="22" y="36" width="6" height="6" fill="#34A853" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M23 39L25 41L27 37" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <line x1="32" y1="39" x2="38" y2="39" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="feature-title">Angket Validasi</h3>
+                    <p class="feature-desc">Formulir validasi untuk menilai kesiapan dan pemahaman siswa dalam
+                        menghadapi bencana.</p>
+                    <a href="#" class="feature-link" onclick="openAngketModal(event)">
+                        <span>Isi Angket</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+    <section id="tentang" class="section section-about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="about-image-frame">
+                        <img src="about_section_bg.png" alt="Sekolah Siaga Bencana" class="about-image" />
+                        <div class="about-image-accent"></div>
+                    </div>
+                    <div class="about-floating-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" fill="#e86520"
+                                opacity="0.2" stroke="#e86520" stroke-width="2" />
+                            <path d="M9 12L11 14L15 10" stroke="#e86520" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <div>
+                            <strong>Kolaborasi Pentahelix</strong>
+                            <span>LP2M UM × BPBD × Sekolah</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag">Tentang Program</span>
+                    <h2 class="section-title">Sekolah Tangguh, <span class="text-gradient">Siaga Bencana</span></h2>
+                    <p class="about-text">
+                        <strong>CSDA Award</strong> (Competition of Student Disaster Awareness) lahir sebagai komitmen
+                        bersama dalam mewujudkan sekolah yang tangguh, siaga, dan sadar bencana. Melalui platform ini,
+                        kami berupaya meningkatkan literasi kebencanaan serta memperkuat budaya kesiapsiagaan di
+                        lingkungan satuan pendidikan, khususnya di wilayah Kabupaten Malang, Kota Malang, dan Kota Batu
+                        tiga daerah yang memiliki karakter geografis dan potensi bencana yang beragam.
+                    </p>
+                    <p class="about-text">
+                        Kolaborasi ini terselenggara berkat sinergi antara Lembaga Penelitian dan Pengabdian Masyarakat
+                        Pusat Lingkungan dan Mitigasi Kebencanaan Universitas Negeri Malang, serta dukungan nyata dari
+                        BNPB Kabupaten Malang, Kota Malang, dan Kota Batu. Kerja sama ini menjadi wujud implementasi
+                        pentahelix dalam penanggulangan bencana melalui kolaborasi akademisi, pemerintah, masyarakat,
+                        dan sekolah sebagai garda terdepan.
+                    </p>
+                    <p class="about-text">
+                        Kesadaran akan risiko bencana perlu ditanamkan sejak dini bukan untuk menakut-nakuti,
+                        melainkan untuk mempersiapkan peserta didik, guru, dan seluruh warga sekolah agar mampu
+                        bertindak cepat, tepat, dan terarah saat bencana terjadi. Melalui CSDA Award, setiap sekolah
+                        didorong untuk:
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" fill="#34A853"
+                                        opacity="0.2" stroke="#34A853" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Mitigasi Berbasis Lingkungan</strong>
+                                <span>Membangun sistem mitigasi berbasis lingkungan sekolah</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                                        stroke="#4285F4" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Rencana Kontinjensi</strong>
+                                <span>Menyusun rencana kontinjensi dan jalur evakuasi</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M17 21V19C17 16.7909 15.2091 15 13 15H5C2.79086 15 1 16.7909 1 19V21M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z"
+                                        stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Edukasi & Simulasi</strong>
+                                <span>Meningkatkan kapasitas warga sekolah melalui edukasi dan simulasi</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M3 9L12 2L21 9V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V9Z"
+                                        stroke="#EA4335" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path d="M9 22V12H15V22" stroke="#EA4335" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Sekolah Aman & Adaptif</strong>
+                                <span>Menghadirkan sekolah yang aman, adaptif, dan berkelanjutan</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-closing">
+                        <p class="about-text"
+                            style="margin-top: 24px; font-style: italic; border-left: 3px solid #e86520; padding-left: 16px;">
+                            Harapan kami, website ini tidak hanya menjadi pusat informasi, tetapi juga ruang inspirasi,
+                            jaringan komunikasi, dan sarana berbagi praktik baik antar sekolah dalam membangun budaya
+                            sadar bencana.
+                        </p>
+                        <p class="about-text" style="font-weight: 600; color: #1a1a2e;">
+                            Dengan semangat gotong royong, mari bersama kita wujudkan ekosistem pendidikan yang lebih
+                            aman bagi generasi masa depan. <em>Sekolah Siaga Bencana bukan sekadar program, melainkan
+                                sebuah gerakan kemanusiaan.</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ TIMELINE / ALUR SECTION ═══════════════════ -->
+    <section id="alur" class="section section-timeline">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Alur Kompetisi</span>
+                <h2 class="section-title">Langkah Menuju <span class="text-gradient">Penghargaan</span></h2>
+                <p class="section-desc">Ikuti setiap tahapan untuk meraih kesempatan mendapatkan penghargaan CSDA Award.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item reveal-left" style="--delay: 0.1s">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-icon" style="background: linear-gradient(135deg, #4285F4, #1a5bc4);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21Z"
+                                    stroke="white" stroke-width="2" />
+                                <path d="M9 7H7V9H9V7Z" fill="white" />
+                                <path d="M11 8H17" stroke="white" stroke-width="2" stroke-linecap="round" />
+                                <path d="M11 12H17" stroke="white" stroke-width="2" stroke-linecap="round" />
+                                <path d="M11 16H17" stroke="white" stroke-width="2" stroke-linecap="round" />
+                                <path d="M9 11H7V13H9V11Z" fill="white" />
+                                <path d="M9 15H7V17H9V15Z" fill="white" />
+                            </svg>
+                        </div>
+                        <h3>Pendaftaran Sekolah</h3>
+                        <p>Sekolah mendaftarkan tim peserta dan melengkapi data administrasi yang diperlukan.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal-right" style="--delay: 0.2s">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-icon" style="background: linear-gradient(135deg, #34A853, #1e7e34);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="white" stroke-width="2"
+                                    stroke-linejoin="round" />
+                                <path d="M2 17L12 22L22 17" stroke="white" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M2 12L12 17L22 12" stroke="white" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Implementasi Program</h3>
+                        <p>Pelaksanaan program literasi kebencanaan di sekolah sesuai panduan yang telah diberikan.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-left" style="--delay: 0.3s">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-icon" style="background: linear-gradient(135deg, #F4B400, #c79100);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 11L12 14L22 4" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M21 12V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3H16"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Verifikasi Data</h3>
+                        <p>Tim panitia memverifikasi kelengkapan data dan dokumen pendukung dari setiap sekolah peserta.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal-right" style="--delay: 0.4s">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-icon" style="background: linear-gradient(135deg, #EA4335, #c5221f);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M2 3H8C9.06087 3 10.0783 3.42143 10.8284 4.17157C11.5786 4.92172 12 5.93913 12 7V21C12 20.2044 11.6839 19.4413 11.1213 18.8787C10.5587 18.3161 9.79565 18 9 18H2V3Z"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M22 3H16C14.9391 3 13.9217 3.42143 13.1716 4.17157C12.4214 4.92172 12 5.93913 12 7V21C12 20.2044 12.3161 19.4413 12.8787 18.8787C13.4413 18.3161 14.2044 18 15 18H22V3Z"
+                                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Penjurian & Analisis</h3>
+                        <p>Proses penilaian oleh dewan juri berdasarkan kriteria yang telah ditetapkan dalam panduan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-left" style="--delay: 0.5s">
+                    <div class="timeline-number">05</div>
+                    <div class="timeline-card timeline-card-final">
+                        <div class="timeline-card-icon" style="background: linear-gradient(135deg, #FFB800, #e86520);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 2L14.5 8.5L21 9.5L16.5 14L17.5 21L12 17.5L6.5 21L7.5 14L3 9.5L9.5 8.5L12 2Z"
+                                    fill="white" stroke="white" stroke-width="1.5" />
+                            </svg>
+                        </div>
+                        <h3>🏆 Penghargaan</h3>
+                        <p>Pengumuman pemenang dan pemberian penghargaan kepada sekolah dengan skor terbaik.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ AWARD IMAGE SECTION ═══════════════════ -->
+    <section class="section section-award">
+        <div class="container">
+            <div class="award-showcase reveal-up">
+                <img src="award_ceremony.png" alt="Acara Penghargaan Prestasi Sekolah" class="award-image" />
+                <div class="award-caption">
+                    <h3>Acara Penghargaan Prestasi Sekolah</h3>
+                    <p>Setiap peserta terbaik berkesempatan meraih penghargaan di ajang CSDA Award</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ QUIZ CTA SECTION ═══════════════════ -->
+    <section id="kuis" class="section section-quiz">
+        <div class="quiz-bg-pattern"></div>
+        <div class="container">
+            <div class="quiz-grid">
+                <div class="quiz-content reveal-left">
+                    <span class="section-tag section-tag-light">Kuis Kebencanaan</span>
+                    <h2 class="section-title section-title-light">Siap Menguji <span
+                            class="text-gradient-light">Pengetahuanmu?</span></h2>
+                    <p class="quiz-desc">
+                        Kuis interaktif tentang mitigasi dan kesiapsiagaan bencana. Uji pemahamanmu dan lihat seberapa
+                        siap kamu menghadapi situasi darurat!
+                    </p>
+                    <div class="quiz-features">
+                        <div class="quiz-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="#FFB800" stroke-width="2" />
+                                <path d="M12 6V12L16 14" stroke="#FFB800" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                            <span>12 menit / kategori</span>
+                        </div>
+                        <div class="quiz-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 11L12 14L22 4" stroke="#34A853" stroke-width="2.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M21 12V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3H16"
+                                    stroke="#34A853" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                            <span>95 soal (4 Kategori)</span>
+                        </div>
+                        <div class="quiz-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M18.364 5.63604C14.8492 2.12132 9.15076 2.12132 5.63604 5.63604C2.12132 9.15076 2.12132 14.8492 5.63604 18.364L12 24L18.364 18.364C21.8787 14.8492 21.8787 9.15076 18.364 5.63604ZM12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12C15 13.6569 13.6569 15 12 15Z"
+                                    fill="#EA4335" />
+                            </svg>
+                            <span>Akses Soal Secara Online</span>
+                        </div>
+                    </div>
+                    <a href="quiz.html" class="btn btn-quiz" id="quizStartBtn">
+                        <span>Mulai Kuis Sekarang</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <p class="quiz-note">Kuis terdiri dari 4 kategori: Pengetahuan, Keterampilan, Sikap, dan Visual Kebencanaan.
+                    </p>
+                </div>
+                <div class="quiz-image-wrapper reveal-right">
+                    <img src="quiz_section_img.png" alt="Students taking quiz" class="quiz-image" />
+                    <div class="quiz-image-overlay"></div>
+                    <div class="quiz-badge">
+                        <span class="quiz-badge-icon">✅</span>
+                        <span>Tersedia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ DISASTER TYPES SECTION ═══════════════════ -->
+    <section class="section section-disasters">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Kategori Materi</span>
+                <h2 class="section-title">Jenis-Jenis <span class="text-gradient">Bencana Alam</span></h2>
+                <p class="section-desc">Pelajari berbagai jenis bencana alam yang sering terjadi di Indonesia dan cara
+                    menghadapinya.</p>
+            </div>
+
+            <div class="disaster-grid">
+                <div class="disaster-card reveal-up" style="--delay: 0.1s">
+                    <div class="disaster-icon" style="--glow: #EA4335;">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L28 20H36L30 28L34 44L24 36L14 44L18 28L12 20H20L24 4Z" fill="#EA4335"
+                                opacity="0.2" />
+                            <path d="M24 4L16 44" stroke="#EA4335" stroke-width="3" stroke-linecap="round" />
+                            <path d="M24 4L32 44" stroke="#EA4335" stroke-width="3" stroke-linecap="round" />
+                            <path d="M10 30H38" stroke="#EA4335" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="24" cy="18" r="4" fill="#EA4335" />
+                        </svg>
+                    </div>
+                    <h3>Gunung Berapi</h3>
+                    <p>Erupsi, lahar, awan panas, dan prosedur evakuasi</p>
+                </div>
+                <div class="disaster-card reveal-up" style="--delay: 0.2s">
+                    <div class="disaster-icon" style="--glow: #4285F4;">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                            <path d="M4 32C8 26 12 30 16 24C20 18 24 22 28 16C32 10 36 14 40 8" stroke="#4285F4"
+                                stroke-width="3" stroke-linecap="round" />
+                            <path d="M4 38C8 32 12 36 16 30C20 24 24 28 28 22C32 16 36 20 40 14" stroke="#4285F4"
+                                stroke-width="3" stroke-linecap="round" opacity="0.5" />
+                            <path d="M4 44C8 38 12 42 16 36C20 30 24 34 28 28C32 22 36 26 40 20" stroke="#4285F4"
+                                stroke-width="3" stroke-linecap="round" opacity="0.3" />
+                        </svg>
+                    </div>
+                    <h3>Tsunami</h3>
+                    <p>Gelombang besar, sistem peringatan dini, dan jalur evakuasi</p>
+                </div>
+                <div class="disaster-card reveal-up" style="--delay: 0.3s">
+                    <div class="disaster-icon" style="--glow: #F4B400;">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 40L18 20L24 30L32 14L40 40H8Z" fill="#F4B400" opacity="0.15" />
+                            <path d="M8 40L18 20L24 30L32 14L40 40" stroke="#F4B400" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M4 40H44" stroke="#F4B400" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="24" cy="10" r="4" fill="#F4B400" />
+                        </svg>
+                    </div>
+                    <h3>Gempa Bumi</h3>
+                    <p>Getaran tektonik, skala Richter, dan prosedur keselamatan</p>
+                </div>
+                <div class="disaster-card reveal-up" style="--delay: 0.4s">
+                    <div class="disaster-icon" style="--glow: #34A853;">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 28C8 28 14 20 24 20C34 20 40 28 40 28V42H8V28Z" fill="#34A853" opacity="0.15" />
+                            <path d="M8 28C8 28 14 20 24 20C34 20 40 28 40 28" stroke="#34A853" stroke-width="3"
+                                stroke-linecap="round" />
+                            <path d="M4 34C4 34 12 26 24 26C36 26 44 34 44 34" stroke="#34A853" stroke-width="3"
+                                stroke-linecap="round" opacity="0.5" />
+                            <path d="M24 12V20" stroke="#34A853" stroke-width="3" stroke-linecap="round" />
+                            <path d="M20 14L24 12L28 14" stroke="#34A853" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Banjir</h3>
+                    <p>Genangan air, tanggul jebol, dan penanganan darurat banjir</p>
+                </div>
+                <div class="disaster-card reveal-up" style="--delay: 0.5s">
+                    <div class="disaster-icon" style="--glow: #9C27B0;">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                            <path d="M12 40L8 28L14 32L10 20L18 26L16 12L24 22L32 12L30 26L38 20L34 32L40 28L36 40H12Z"
+                                fill="#9C27B0" opacity="0.15" />
+                            <path d="M12 40L8 28L14 32L10 20L18 26L16 12L24 22L32 12L30 26L38 20L34 32L40 28L36 40H12Z"
+                                stroke="#9C27B0" stroke-width="2.5" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Tanah Longsor</h3>
+                    <p>Pergerakan tanah, daerah rawan, dan mitigasi longsor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="logo_lp2m_bnpb.png" alt="Logo LP2M UM & BNPB" class="footer-logo-img" />
+                    </div>
+                    <p>Competition of Student Disaster Awareness — Mewujudkan sekolah tangguh, siaga, dan sadar
+                        bencana melalui kolaborasi LP2M UM dan BNPB.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Navigasi</h4>
+                    <a href="#beranda">Beranda</a>
+                    <a href="#tentang">Tentang</a>
+                    <a href="#fitur">Fitur</a>
+                    <a href="#alur">Alur Kompetisi</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Fitur</h4>
+                    <a href="#">Guide Book</a>
+                    <a href="#">Instrumen Sarana</a>
+                    <a href="#">Soal Kebencanaan</a>
+                    <a href="#">Angket Validasi</a>
+                </div>
+                <div class="footer-links-group footer-contact">
+                    <h4>Kontak</h4>
+                    <a href="#">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 5.02944 7.02944 1 12 1C16.9706 1 21 5.02944 21 10Z"
+                                stroke="currentColor" stroke-width="2" />
+                            <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Graha Rektorat Lantai 6, UM<br>Jalan Semarang 5, Malang 65145
+                    </a>
+                    <a href="tel:0341551312">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.97C20.24 21.03 19.48 21 18.72 20.88C14.4 20.12 10.37 18.17 7.1 14.9C3.83 11.63 1.88 7.6 1.12 3.28C1 2.52 0.97 1.76 1.03 1C1.07 0.44 1.52 0 2.08 0H5.08C5.56 0 5.97 0.34 6.05 0.81C6.22 1.88 6.5 2.92 6.89 3.93L5.26 5.56C7.18 9.2 10.8 12.82 14.44 14.74L16.07 13.11C17.08 13.5 18.12 13.78 19.19 13.95C19.66 14.03 20 14.44 20 14.92L22 16.92Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        0341-551312
+                    </a>
+                    <a href="mailto:ketua.lp2m@um.ac.id">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M22 7L13.03 12.7C12.39 13.1 11.61 13.1 10.97 12.7L2 7" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        ketua.lp2m@um.ac.id
+                    </a>
+                    <a href="mailto:publisher@um.ac.id">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M22 7L13.03 12.7C12.39 13.1 11.61 13.1 10.97 12.7L2 7" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        publisher@um.ac.id
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CSDA Award LP2M Pusat Lingkungan dan Mitigasi Kebencanaan Universitas Negeri Malang.
+                </p>
+                <p>Sekolah Siaga Bencana bukan sekadar program, melainkan sebuah gerakan kemanusiaan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════ ANGKET VALIDASI MODAL ═══════════════════ -->
+    <div class="angket-modal-overlay" id="angketModal">
+        <div class="angket-modal">
+            <button class="angket-modal-close" onclick="closeAngketModal()" aria-label="Tutup">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+            <div class="angket-modal-icon">
+                <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+                    <rect x="18" y="16" width="28" height="40" rx="2" fill="#E8EAED" stroke="#EA4335"
+                        stroke-width="2.5" />
+                    <rect x="26" y="10" width="12" height="10" rx="2" fill="#9AA0A6" stroke="#EA4335"
+                        stroke-width="2.5" />
+                    <circle cx="32" cy="14" r="2" fill="white" />
+                    <rect x="22" y="26" width="6" height="6" fill="#34A853" stroke="#EA4335" stroke-width="1.5" />
+                    <path d="M23 29L25 31L27 27" stroke="#EA4335" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <line x1="32" y1="29" x2="42" y2="29" stroke="#EA4335" stroke-width="2.5" stroke-linecap="round" />
+                    <rect x="22" y="36" width="6" height="6" fill="#34A853" stroke="#EA4335" stroke-width="1.5" />
+                    <path d="M23 39L25 41L27 37" stroke="#EA4335" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <line x1="32" y1="39" x2="38" y2="39" stroke="#EA4335" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+            </div>
+            <h3 class="angket-modal-title">Angket Validasi</h3>
+            <p class="angket-modal-desc">Pilih peran Anda untuk mengisi angket validasi yang sesuai:</p>
+            <div class="angket-modal-buttons">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSd_no_Ie8Ay499kE71D6Ds-Eq6-3HjC_3wZFWBVTflGaHktow/viewform"
+                    target="_blank" class="angket-btn angket-btn-guru">
+                    <div class="angket-btn-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path d="M20 21V19C20 16.7909 18.2091 15 16 15H8C5.79086 15 4 16.7909 4 19V21"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="angket-btn-text">
+                        <strong>Guru</strong>
+                        <span>Angket untuk tenaga pendidik</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="angket-btn-arrow">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCFS7Sr1UKNSOREpSsJqJpvT7Wz_X9DCOlJjMaqYtRvEmoNQ/viewform"
+                    target="_blank" class="angket-btn angket-btn-siswa">
+                    <div class="angket-btn-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M2 3H8C9.06087 3 10.0783 3.42143 10.8284 4.17157C11.5786 4.92172 12 5.93913 12 7V21C12 20.2044 11.6839 19.4413 11.1213 18.8787C10.5587 18.3161 9.79565 18 9 18H2V3Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M22 3H16C14.9391 3 13.9217 3.42143 13.1716 4.17157C12.4214 4.92172 12 5.93913 12 7V21C12 20.2044 12.3161 19.4413 12.8787 18.8787C13.4413 18.3161 14.2044 18 15 18H22V3Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="angket-btn-text">
+                        <strong>Siswa</strong>
+                        <span>Angket untuk peserta didik</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="angket-btn-arrow">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_B54azJl9kIgaMRuzz6PP_KMb2VPTXAT7vvdZnTSzl_ZCAQ/viewform"
+                    target="_blank" class="angket-btn angket-btn-pemerintah">
+                    <div class="angket-btn-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path d="M3 21H21M4 18H20M6 18V13M10 18V13M14 18V13M18 18V13M12 3L22 10H2L12 3Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="angket-btn-text">
+                        <strong>Pemerintah</strong>
+                        <span>Angket untuk instansi pemerintah</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="angket-btn-arrow">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+            <button class="angket-modal-back" onclick="closeAngketModal()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M19 12H5M5 12L11 18M5 12L11 6" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Kembali</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
